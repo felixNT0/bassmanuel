@@ -38,6 +38,11 @@ const photos = [
     location: "Performance",
   },
   { src: "/lapai.jpeg", alt: "Concert in Lapai", location: "Niger State" },
+  {
+    src: "/bassmanuel in koge christmas carol.jpg",
+    alt: "Koge Christmas Carol",
+    location: "Kingdom of God Embassy",
+  },
 ];
 
 export function Gallery() {

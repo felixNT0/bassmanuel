@@ -66,13 +66,13 @@ const nextConfig: NextConfig = {
             key: "Content-Security-Policy",
             value:
               "default-src 'self'; " +
-              "script-src 'self' 'unsafe-inline' 'unsafe-eval' *.facebook.com *.fbcdn.net *.google.com *.gstatic.com *.youtube.com *.ytimg.com *.google-analytics.com; " +
-              "style-src 'self' 'unsafe-inline' *.googleapis.com; " +
-              "img-src 'self' data: blob: *.facebook.com *.fbcdn.net *.google.com *.gstatic.com *.youtube.com *.ytimg.com *.google-analytics.com; " +
-              "font-src 'self' data: *.googleapis.com *.gstatic.com; " +
-              "connect-src 'self' *.google-analytics.com *.facebook.com *.fbcdn.net formsubmit.co; " +
+              "script-src 'self' 'unsafe-inline' 'unsafe-eval' www.googletagmanager.com *.google-analytics.com; " +
+              "style-src 'self' 'unsafe-inline' fonts.googleapis.com; " +
+              "img-src 'self' data: blob: i.ytimg.com *.google-analytics.com; " +
+              "font-src 'self' data: fonts.googleapis.com fonts.gstatic.com; " +
+              "connect-src 'self' *.google-analytics.com formsubmit.co; " +
               "media-src 'self' *.youtube.com *.ytimg.com; " +
-              "frame-src 'self' *.youtube.com *.facebook.com; " +
+              "frame-src 'self' www.youtube.com; " +
               "worker-src 'self' blob:; " +
               "form-action 'self' formsubmit.co; " +
               "base-uri 'self'; " +
